@@ -1,0 +1,61 @@
+.rvworkspace .rvvoices .rvtitle {
+  margin-bottom: 2px;
+}
+.rvvoices > .rvscope {
+  margin-bottom: 12px;
+}
+.rvvoiceitem {
+  padding: 14px;
+  margin-top: 12px;
+  background: #1b1c21;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.rvvoiceitem header,
+.rvvoiceitem footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.rvvoiceitem header span {
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.rvvoiceitem header small {
+  color: var(--warn);
+  margin-left: auto;
+}
+.rvvoiceitem.rvaudited header small {
+  color: var(--mint);
+}
+.rvvoicecopy {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr);
+  margin: 9px 0;
+  gap: 4px;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.rvvoicecopy span {
+  color: var(--muted);
+}
+.rvvoiceitem footer {
+  margin-top: 12px;
+}
+.rvvoiceitem footer .line {
+  height: 32px;
+  padding: 0 10px;
+  font-size: 13px;
+}
+.rvvoiceitem footer .rvplaying {
+  color: var(--hot);
+  border-color: var(--hot);
+}
+.rvvoiceitem footer .rvlight {
+  margin-left: auto;
+}

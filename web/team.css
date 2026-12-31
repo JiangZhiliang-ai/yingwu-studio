@@ -1,0 +1,211 @@
+body.landing {
+  display: block;
+  background: var(--bg);
+}
+.landing #top,
+.landing #rail {
+  display: none;
+}
+.landing #main {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+}
+.signin {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(360px, 1fr);
+  width: min(100%, 1380px);
+  height: 100%;
+  min-height: 550px;
+  background: var(--panel);
+}
+.sceneCover {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(38px, 5vw, 82px);
+  background:
+    linear-gradient(180deg, #090b1177, transparent 42%, #0d0e11db),
+    url('../media/scenes/garden.jpg') center center/cover;
+}
+.landing .brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 640;
+  letter-spacing: 2px;
+  color: #fff;
+}
+.sceneCover h1 {
+  font-size: clamp(26px, 3.5vw, 48px);
+  font-weight: 620;
+  letter-spacing: 0.02em;
+}
+.sceneCover p {
+  font-size: 17px;
+  margin-top: 12px;
+}
+#signIn {
+  width: min(78%, 362px);
+  display: grid;
+  gap: 21px;
+  align-self: center;
+  justify-self: center;
+}
+#signIn h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+#signIn p {
+  color: var(--muted);
+  margin-top: -10px;
+}
+#signIn #loginError {
+  color: var(--warn);
+  min-height: 18px;
+}
+#signIn label {
+  display: grid;
+  gap: 9px;
+}
+#signIn button,
+#signIn input {
+  height: 46px;
+}
+#signIn small {
+  color: var(--mint);
+}
+#top .savedWrap {
+  flex-shrink: 0;
+}
+.teamSheet,
+.candidate,
+.inbox {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.teamSheet {
+  overflow: auto;
+  max-height: 73vh;
+  overscroll-behavior: contain;
+  padding: 3px;
+}
+.rvside .teamSheet {
+  overflow: visible;
+  max-height: none;
+  padding: 0;
+  gap: 6px;
+}
+.teamSheet label {
+  display: grid;
+  gap: 7px;
+  color: #cccdd4;
+  min-width: 0;
+}
+.inbox {
+  margin: auto;
+  padding: 34px;
+  width: min(94%, 720px);
+}
+.tLine,
+.tTabs,
+.protection {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+.tLine {
+  padding: 9px 0;
+  border-bottom: 1px solid var(--edge);
+  overflow-wrap: anywhere;
+}
+.tLine small {
+  display: block;
+}
+.tLine > :first-child {
+  margin-right: auto;
+}
+.tLine label:first-child {
+  flex: 1;
+}
+.tLine label:not(:first-child) {
+  width: 175px;
+}
+.tTabs {
+  justify-content: flex-start;
+}
+.tTabs .chosen,
+.protection .on {
+  color: var(--mint);
+  background: #173330;
+}
+.tForm {
+  display: grid;
+  gap: 12px;
+  align-items: end;
+  grid-template-columns: 1fr 1fr 150px auto;
+}
+.tForm select,
+.tForm button {
+  height: 41px;
+}
+.tSource {
+  width: 100%;
+  height: 25vh;
+  object-fit: contain;
+}
+.protection {
+  gap: 3px;
+  flex-wrap: wrap;
+}
+.protection button {
+  font-size: 13px;
+  padding: 4px 7px;
+}
+.candidate {
+  padding: 15px;
+  background: var(--raised);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.candidate p {
+  user-select: text;
+  -webkit-user-select: text;
+}
+@media (max-width: 680px) {
+  .signin {
+    display: block;
+    min-height: 100%;
+    overflow: auto;
+  }
+  .sceneCover {
+    padding: 24px;
+    gap: 48px;
+  }
+  #signIn {
+    margin: 28px auto;
+    width: 86%;
+  }
+  .tForm {
+    grid-template-columns: 1fr;
+  }
+  .tLine {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 1220px) {
+  #top .quiet[data-cmd='team:panel'] {
+    max-width: 132px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    display: block;
+    padding: 0 6px;
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "output-studio",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "bash native/build.sh",
+    "test": "node --test --test-concurrency=2 test/*.test.mjs engines/poster/poster.test.mjs engines/vision/vision.test.mjs engines/drama/tests/drama.test.mjs",
+    "dev": "node src/server.mjs",
+    "team": "node src/server.mjs --team",
+    "start": "open '产出汇总.app'",
+    "verify": "bash test/verify.sh",
+    "test:offline": "node test/offline.mjs",
+    "engines": "node --input-type=module -e \"import { engines } from './src/engines.mjs'; console.log(JSON.stringify(await engines(),null,2))\"",
+    "setup:engines": "bash engines/setup.sh",
+    "test:motion": "node test/offline.mjs --motion",
+    "produce": "node src/produce.mjs",
+    "test:production": "node test/offline.mjs --production",
+    "test:recovery": "node test/recovery.mjs"
+  },
+  "dependencies": {
+    "saxes": "6.0.0",
+    "sharp": "0.35.6",
+    "yauzl": "3.4.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "JiangZhiliang"
+}

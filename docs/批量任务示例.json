@@ -1,0 +1,54 @@
+{
+  "orders": [
+    {
+      "id": "鲜橙双图",
+      "product": {
+        "name": "MORI 鲜橙气泡水", "category": "非化妆品",
+        "spec": "330 mL",
+        "facts": "鲜橙风味、细密气泡、便携罐装"
+      },
+      "assets": [
+        {"file": "../assets/mori.png", "label": "包装原图"},
+        {"file": "../assets/beach.png", "label": "海岛展示图"}
+      ],
+      "imageEngine": "local",
+      "images": [
+        {"asset": 1, "scene": "white", "title": "鲜橙气泡水", "subtitle": "MORI   /   330 mL"},
+        {"asset": 2, "scene": "beach", "title": "鲜橙入夏"}
+      ],
+      "cover": 1,
+      "variants": [
+        {
+          "id": "双镜头",
+          "platform": "douyin",
+          "draft": "鲜橙风味，细密气泡。便携罐装，330 mL。",
+          "shots": [
+            {"image": 1, "seconds": 3, "caption": "鲜橙风味，细密气泡。"},
+            {"image": 2, "seconds": 3, "caption": "便携罐装，330 mL。"}
+          ]
+        },
+        {
+          "id": "商品图文",
+          "platform": "jd",
+          "analyze": false,
+          "draft": "MORI 鲜橙气泡水，330 mL，便携罐装。",
+          "video": false
+        }
+      ]
+    },
+    {
+      "id": "鲜橙单图",
+      "product": {
+        "name": "MORI 鲜橙气泡水", "category": "非化妆品",
+        "spec": "330 mL",
+        "facts": "鲜橙风味、细密气泡、便携罐装"
+      },
+      "file": "../assets/mori.png",
+      "platform": "xiaohongshu",
+      "analyze": false,
+      "draft": "MORI 鲜橙气泡水，鲜橙风味，细密气泡。",
+      "imageEngine": "local",
+      "images": [{"scene": "garden", "title": "鲜橙风味"}]
+    }
+  ]
+}

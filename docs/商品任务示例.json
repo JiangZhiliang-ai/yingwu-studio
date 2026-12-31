@@ -1,0 +1,14 @@
+{
+  "file": "../assets/mori.png",
+  "product": {
+    "name": "MORI 鲜橙气泡水", "category": "非化妆品",
+    "spec": "330 mL",
+    "facts": "鲜橙风味、细密气泡、便携罐装"
+  },
+  "platform": "douyin",
+  "images": [
+    {"scene": "beach", "ratio": "3:4", "title": "鲜橙入夏", "subtitle": "MORI   /   330 mL"}
+  ],
+  "voice": "say",
+  "videoEngine": "local"
+}

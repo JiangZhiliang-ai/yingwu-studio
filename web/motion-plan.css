@@ -1,0 +1,62 @@
+.motionHint,
+.motionRow,
+.motionActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.motionHint {
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+  line-height: 1.45;
+}
+.motionHint button.link {
+  font-size: 12px;
+  flex-shrink: 0;
+}
+.motionPlan {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+.motionRows {
+  max-height: min(38vh, 340px);
+  overflow-y: auto;
+  border-block: 1px solid var(--edge);
+}
+.motionRow {
+  min-height: 59px;
+  padding: 8px 0;
+}
+.motionRow + .motionRow {
+  border-top: 1px solid var(--edge);
+}
+.motionRow img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: var(--bg);
+}
+.motionRow small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+.motionState {
+  margin-left: auto;
+  color: var(--mint);
+  font-size: 13px;
+}
+.motionState.prepare {
+  color: var(--hot);
+}
+.motionState.missing {
+  color: var(--warn);
+}
+.motionActions {
+  justify-content: flex-end;
+  margin-top: 4px;
+}

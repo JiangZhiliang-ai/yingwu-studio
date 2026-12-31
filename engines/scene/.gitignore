@@ -1,0 +1,8 @@
+.venv/
+.uv-cache/
+.runtime/
+.pys/
+model/
+*.log
+.test-*/
+*.png

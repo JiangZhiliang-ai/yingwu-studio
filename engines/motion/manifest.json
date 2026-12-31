@@ -1,0 +1,26 @@
+{
+  "id": "ByteDance/AnimateDiff-Lightning",
+  "sha": "027c893eec01df7330f5d4b733bc9485ee02e8b2",
+  "files": [
+    {
+      "rfilename": "LICENSE.md",
+      "blobId": "3cc493e2369172e822e2715e0a2809fd68760e61",
+      "size": 14349
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "f5b9326018a3b9fa3611a2c48ab9b38692970512",
+      "size": 6545
+    },
+    {
+      "rfilename": "animatediff_lightning_4step_diffusers.safetensors",
+      "blobId": "51499d174a6e314b9112d00ca29d9f4ac1a70ead",
+      "size": 907702248,
+      "lfs": {
+        "sha256": "8f3330914edd8fc2ee5659e6944323858feb0ec21cc913789202d043f69b5e17",
+        "size": 907702248,
+        "pointerSize": 134
+      }
+    }
+  ]
+}

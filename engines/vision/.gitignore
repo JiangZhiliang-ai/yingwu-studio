@@ -1,0 +1,9 @@
+.venv/
+.cutenv/
+.uv-cache/
+.pys/
+.runtime/
+.test-*/
+models/
+__pycache__/
+*.log
